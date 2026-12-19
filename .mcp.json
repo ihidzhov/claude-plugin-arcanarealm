@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arcanarealm": {
+      "type": "http",
+      "url": "https://mcp.arcanarealm.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "arcanarealm",
+  "description": "ArcanaRealm tarot plugin for Claude.",
+  "owner": {
+    "name": "Ivan Hidzhov"
+  },
+  "plugins": [
+    {
+      "name": "arcanarealm",
+      "source": "./",
+      "description": "Tarot card meanings and reflective spreads from ArcanaRealm."
+    }
+  ]
+}
