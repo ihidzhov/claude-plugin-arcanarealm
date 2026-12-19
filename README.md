@@ -38,3 +38,9 @@ The tools receive no personal question and no conversation history. The service 
 - Privacy policy: <https://arcanarealm.com/chatgpt-plugin/privacy/>
 - Terms of service: <https://arcanarealm.com/chatgpt-plugin/terms/>
 - Support: <https://arcanarealm.com/contact/>
+
+## License
+
+Copyright 2026 Ivan Hidzhov. Licensed under the [Apache License 2.0](LICENSE).
+
+The license covers this plugin repository only. The ArcanaRealm name, the MCP service and its card content are not part of it.
