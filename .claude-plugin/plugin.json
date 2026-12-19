@@ -15,5 +15,5 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://arcanarealm.com/chatgpt-plugin/privacy/",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
